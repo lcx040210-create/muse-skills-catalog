@@ -1,0 +1,975 @@
+{
+ "scan_date": "2026-12-24",
+ "total": 908,
+ "category_counts": {
+  "开发工具": 198,
+  "视频": 164,
+  "合集/目录": 160,
+  "其他/通用": 146,
+  "社媒运营": 53,
+  "图像/设计": 50,
+  "文案/写作": 30,
+  "效率/办公": 26,
+  "数据/研究": 19,
+  "商业/营销": 17,
+  "语音/音频": 13,
+  "加密/金融": 13,
+  "生活服务": 12,
+  "安全/审计": 7
+ },
+ "installed_count": 2,
+ "has_skill_md_confirmed": 36,
+ "queries": [
+  {
+   "slice": "topic",
+   "query": "topic:muse-skill",
+   "total_count": 57,
+   "pages_fetched": 1
+  },
+  {
+   "slice": "topic",
+   "query": "topic:muse-skills",
+   "total_count": 3,
+   "pages_fetched": 1
+  },
+  {
+   "slice": "topic",
+   "query": "topic:muse-ai skill",
+   "total_count": 47,
+   "pages_fetched": 1
+  },
+  {
+   "slice": "topic",
+   "query": "topic:meta-muse",
+   "total_count": 193,
+   "pages_fetched": 2
+  },
+  {
+   "slice": "topic",
+   "query": "topic:muse skill",
+   "total_count": 113,
+   "pages_fetched": 2
+  },
+  {
+   "slice": "name",
+   "query": "\"muse skill\" in:name,description",
+   "total_count": 424,
+   "pages_fetched": 3,
+   "items_fetched": 300,
+   "truncated": true
+  },
+  {
+   "slice": "name",
+   "query": "muse-skill in:name",
+   "total_count": 476,
+   "pages_fetched": 3,
+   "items_fetched": 300,
+   "truncated": true
+  },
+  {
+   "slice": "name",
+   "query": "\"Meta Muse\" skill",
+   "total_count": 86,
+   "pages_fetched": 1,
+   "items_fetched": 86,
+   "truncated": false
+  },
+  {
+   "slice": "name",
+   "query": "\"muse.ai\" skill",
+   "total_count": 116,
+   "pages_fetched": 2,
+   "items_fetched": 116,
+   "truncated": false
+  },
+  {
+   "slice": "name",
+   "query": "muse skills in:name",
+   "total_count": 238,
+   "pages_fetched": 3,
+   "items_fetched": 238,
+   "truncated": false
+  },
+  {
+   "slice": "code",
+   "query": "filename:SKILL.md muse",
+   "tool": "search_code",
+   "total_count": 32896,
+   "pages_fetched": 3
+  },
+  {
+   "slice": "code",
+   "query": "filename:SKILL.md \"muse.ai\"",
+   "tool": "search_code",
+   "total_count": 156,
+   "pages_fetched": 3
+  },
+  {
+   "slice": "code",
+   "query": "filename:SKILL.md \"Meta Muse\"",
+   "tool": "search_code",
+   "total_count": 329,
+   "pages_fetched": 3
+  },
+  {
+   "slice": "code",
+   "query": "awesome muse skills",
+   "tool": "search_repositories",
+   "total_count": 23,
+   "pages_fetched": 3
+  },
+  {
+   "slice": "code",
+   "query": "muse skills collection",
+   "tool": "search_repositories",
+   "total_count": 27,
+   "pages_fetched": 3
+  },
+  {
+   "slice": "code",
+   "query": "muse agent skills",
+   "tool": "search_repositories",
+   "total_count": 413,
+   "pages_fetched": 3
+  },
+  {
+   "slice": "supplement",
+   "query": "\"muse skill\" in:name,description (pages 4-5) / muse-skill in:name (pages 4-5) / muse agent skills (page 4)",
+   "total_count": null,
+   "pages_fetched": 5
+  }
+ ],
+ "coverage_note": "GitHub 搜索无法保证字面意义的全部：本目录为多检索式翻页取回后去重、按名称/描述/topic 人工规则筛选的结果；filename:SKILL.md muse 一式 total 32896 噪声过大仅取前 300 用于标注 SKILL.md，未逐条纳入；未被检索式命中或排名靠后的仓库可能遗漏。",
+ "excluded_examples": [
+  {
+   "full_name": "0353497/museum_skills_w28",
+   "reasons": [
+    "museum词义误命中，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "18613620657/meta-muse-registration-guide",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "573680158-code/beiyong",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "aaminu/c_musings",
+   "reasons": [
+    "Musings 子串误报（C 编程项目合集），与 Meta Muse 无关"
+   ]
+  },
+  {
+   "full_name": "abelxmendoza/discord-agent-presence",
+   "reasons": [
+    "name/description 无 Meta Muse 证据，仅 topic 蹭 muse/meta-muse，通用项目"
+   ]
+  },
+  {
+   "full_name": "aboodi76/meta-muse-ai-setup-and-1b-token-guide",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "academic-and-personal-projects/tontine-pilot",
+   "reasons": [
+    "hackathon/用 Muse 模型做的应用，非供 Muse 使用的 skill/工具"
+   ]
+  },
+  {
+   "full_name": "adedamolabasit/skillmuseum-client",
+   "reasons": [
+    "museum词义误命中，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "adedamolabasit/skillmuseum-server",
+   "reasons": [
+    "museum词义误命中，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "agentmuse502-art/musenote-skills",
+   "reasons": [
+    "MuseNote品牌名，无Meta Muse指向"
+   ]
+  },
+  {
+   "full_name": "agustindiazcano/nasa-mars-tango-horizon",
+   "reasons": [
+    "hackathon/用 Muse 模型做的应用，非供 Muse 使用的 skill/工具"
+   ]
+  },
+  {
+   "full_name": "agustindiazcano/software-ai-eval",
+   "reasons": [
+    "研究/评测/数据，非可用的 Muse skill/工具"
+   ]
+  },
+  {
+   "full_name": "ai-deal-radar/muse-pool-hub",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "ai-music-muse/skills",
+   "reasons": [
+    "仅owner用户名含muse，仓库本身与Meta Muse无关"
+   ]
+  },
+  {
+   "full_name": "aicodedecode/aicodedecode",
+   "reasons": [
+    "GitHub profile README，仅在简介中提及 awesome-muse-skills，本身非技能/合集仓库"
+   ]
+  },
+  {
+   "full_name": "aidenxu-1/museframe-skill",
+   "reasons": [
+    "Codex Skill，MuseFrame品牌名，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "ally-muse/skills",
+   "reasons": [
+    "仅owner用户名含muse，仓库本身与Meta Muse无关"
+   ]
+  },
+  {
+   "full_name": "alpha-park/genpark-agentic-cart-abandonment-recovery-orchestrator-skill",
+   "reasons": [
+    "GenPark平台技能，仅inspired by Meta Muse，非Muse skill"
+   ]
+  },
+  {
+   "full_name": "alpha-park/genpark-agentic-commerce-intent-cart-checkout-skill",
+   "reasons": [
+    "GenPark平台技能，仅inspired by Meta Muse，非Muse skill"
+   ]
+  },
+  {
+   "full_name": "alpha-park/genpark-agentic-post-purchase-dispute-arbiter-skill",
+   "reasons": [
+    "GenPark平台技能，仅inspired by Meta Muse，非Muse skill"
+   ]
+  },
+  {
+   "full_name": "alpha-park/genpark-agentic-travel-multi-leg-itinerary-synthesizer-skill",
+   "reasons": [
+    "GenPark平台技能，仅inspired by Meta Muse，非Muse skill"
+   ]
+  },
+  {
+   "full_name": "alpha-park/genpark-commerce-dynamic-bundling-recommender-skill",
+   "reasons": [
+    "GenPark平台技能，仅inspired by Meta Muse，非Muse skill"
+   ]
+  },
+  {
+   "full_name": "alpha-park/genpark-cross-platform-commerce-inventory-arbitrage-skill",
+   "reasons": [
+    "GenPark平台技能，仅inspired by Meta Muse，非Muse skill"
+   ]
+  },
+  {
+   "full_name": "alpha-park/genpark-hume-ai-empathic-voice-prosody-expression-analyzer-skill",
+   "reasons": [
+    "GenPark平台技能，仅inspired by Meta Muse，非Muse skill"
+   ]
+  },
+  {
+   "full_name": "alpha-park/genpark-multimodal-spatial-audio-visual-grounding-skill",
+   "reasons": [
+    "GenPark平台技能，仅inspired by Meta Muse，非Muse skill"
+   ]
+  },
+  {
+   "full_name": "alpha-park/genpark-muse-episodic-memory-stream-skill",
+   "reasons": [
+    "GenPark平台技能，仅inspired by Meta Muse，非Muse skill"
+   ]
+  },
+  {
+   "full_name": "altera-skills/todo-museum",
+   "reasons": [
+    "museum词义误命中，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "amado2k5/museum-kits",
+   "reasons": [
+    "museum 子串误报，与 Meta Muse 无关"
+   ]
+  },
+  {
+   "full_name": "anil-matcha/suparagent",
+   "reasons": [
+    "Meta Muse 替代品/独立个人 agent，非 Muse skill/合集/工具"
+   ]
+  },
+  {
+   "full_name": "arunkanagarajak/zapproofos",
+   "reasons": [
+    "hackathon/用 Muse 模型做的应用，非供 Muse 使用的 skill/工具"
+   ]
+  },
+  {
+   "full_name": "babicat4242-svg/meta-muse-video-prompting",
+   "reasons": [
+    "面向Claude/Codex的Meta Muse Video提示词技能，非Meta Muse个人agent的skill"
+   ]
+  },
+  {
+   "full_name": "babicat4242-svg/muse-2-prompt-public",
+   "reasons": [
+    "面向Codex/WorkBuddy/Claude等外部agent调用Meta Muse Image/Video 2模型的技能，非Meta Muse个人agent的skill"
+   ]
+  },
+  {
+   "full_name": "barbar1sbas/skillbox_museum",
+   "reasons": [
+    "museum词义误命中，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "bayashka1234/skills-code-with-dream-the-muse",
+   "reasons": [
+    "GitHub Codespaces练习仓库，非Meta Muse skill"
+   ]
+  },
+  {
+   "full_name": "benthepythondev00/art-museum-intelligence-skill",
+   "reasons": [
+    "museum 子串误报（大都会艺术博物馆检索技能），非 Meta Muse 技能"
+   ]
+  },
+  {
+   "full_name": "billyrdavis1985-bot/forgevigil",
+   "reasons": [
+    "hackathon/用 Muse 模型做的应用，非供 Muse 使用的 skill/工具"
+   ]
+  },
+  {
+   "full_name": "chromitecr/skills",
+   "reasons": [
+    "代码命中仅为 SKILL.md 中提及导出谱子供 MuseScore 使用，muse 为 MuseScore 子串误报"
+   ]
+  },
+  {
+   "full_name": "cicicrystal2026/museum-corpus-skill",
+   "reasons": [
+    "museum词义误命中，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "codebelkalam/muse-video-2-prompter",
+   "reasons": [
+    "面向Codex/WorkBuddy/Claude等外部agent调用Meta Muse Image/Video 2模型的技能，非Meta Muse个人agent的skill"
+   ]
+  },
+  {
+   "full_name": "conwan30/qortime-ai",
+   "reasons": [
+    "Muse Spark黑客松项目，skill为游戏技能含义，非Muse skill"
+   ]
+  },
+  {
+   "full_name": "danboss4400-cloud/muse-invite-code-8lhc4z",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "deepstriker88/muse-ai-invite",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "denizyunus/athena",
+   "reasons": [
+    "Muse Spark黑客松项目，非Muse skill"
+   ]
+  },
+  {
+   "full_name": "dilmerv/minimalgolfvr",
+   "reasons": [
+    "hackathon/用 Muse 模型做的应用，非供 Muse 使用的 skill/工具"
+   ]
+  },
+  {
+   "full_name": "dorangao/explainbackapp",
+   "reasons": [
+    "hackathon/用 Muse 模型做的应用，非供 Muse 使用的 skill/工具"
+   ]
+  },
+  {
+   "full_name": "fayerman-source/cross-border-fbar",
+   "reasons": [
+    "name/description 无 Meta Muse 证据，仅 topic 蹭 muse/meta-muse，通用项目"
+   ]
+  },
+  {
+   "full_name": "federiker/donizetti",
+   "reasons": [
+    "代码命中为音乐/MuseScore 相关内容，muse 为子串误报，与 Meta Muse 无关"
+   ]
+  },
+  {
+   "full_name": "hamhuiheon/uptake",
+   "reasons": [
+    "name/description 无 Meta Muse 证据，仅 topic 蹭 muse/meta-muse，通用项目"
+   ]
+  },
+  {
+   "full_name": "harlan-jpg/skillspaleoprairiemuseum",
+   "reasons": [
+    "museum词义误命中，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "heliuqu-ship-it/meta-muse-invite-code-q82lhi",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "hermuserra/hermuserra-ai-resume-screening",
+   "reasons": [
+    "简历筛选平台，skill为技能缺口含义，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "hongstowen/musescore3-editor-skill",
+   "reasons": [
+    "MuseScore乐谱软件，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "hugoou/dsh-musescore-skills",
+   "reasons": [
+    "MuseScore乐谱软件，非Meta Muse",
+    "MuseScore 乐谱软件技能（sheet music），与 Meta Muse 无关"
+   ]
+  },
+  {
+   "full_name": "hxx5661287/muse-video-2-skill",
+   "reasons": [
+    "面向Codex/WorkBuddy/Claude等外部agent调用Meta Muse Image/Video 2模型的技能，非Meta Muse个人agent的skill"
+   ]
+  },
+  {
+   "full_name": "ikstro/muse-skill",
+   "reasons": [
+    "Claude Code设计技能，muse为灵感含义，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "imgutss/pol-cloudflare-bridge",
+   "reasons": [
+    "name/description 无 Meta Muse 证据，仅 topic 蹭 muse/meta-muse，通用项目"
+   ]
+  },
+  {
+   "full_name": "imteyaz087/meta-muse-invite-code-ms159y",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "imteyaz087/meta-muse-invite-code-ttcq6p",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "imteyaz087/meta-muse-invite-codes",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "ismailbanouigu/polli-pocket-museum",
+   "reasons": [
+    "museum 子串误报（mini-museum），非 Meta Muse 技能"
+   ]
+  },
+  {
+   "full_name": "jarrett-muse/skills-introduction-to-github",
+   "reasons": [
+    "GitHub Skills入门练习仓库，非Meta Muse skill"
+   ]
+  },
+  {
+   "full_name": "jaybba09-pixel/skillopt-runs",
+   "reasons": [
+    "研究/评测/数据，非可用的 Muse skill/工具"
+   ]
+  },
+  {
+   "full_name": "jayeagle/museum-skill",
+   "reasons": [
+    "museum词义误命中，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "jo-peace/stockpilot-ai",
+   "reasons": [
+    "hackathon/用 Muse 模型做的应用，非供 Muse 使用的 skill/工具"
+   ]
+  },
+  {
+   "full_name": "jooler/kepcup",
+   "reasons": [
+    "Meta Muse 替代品/独立个人 agent，非 Muse skill/合集/工具"
+   ]
+  },
+  {
+   "full_name": "kaumnen/aims",
+   "reasons": [
+    "name/description 无 Meta Muse 证据，仅 topic 蹭 muse/meta-muse，通用项目"
+   ]
+  },
+  {
+   "full_name": "kstost/agent-skills-muse-video-2",
+   "reasons": [
+    "面向Codex/WorkBuddy/Claude等外部agent调用Meta Muse Image/Video 2模型的技能，非Meta Muse个人agent的skill"
+   ]
+  },
+  {
+   "full_name": "leverage-effect/musey-skills",
+   "reasons": [
+    "Musey音乐创作平台技能，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "libai1024/musefold-skills",
+   "reasons": [
+    "Musefold品牌名，无Meta Muse指向"
+   ]
+  },
+  {
+   "full_name": "marinabeguin/pivot",
+   "reasons": [
+    "hackathon/用 Muse 模型做的应用，非供 Muse 使用的 skill/工具"
+   ]
+  },
+  {
+   "full_name": "martin-fabbri/lotfit",
+   "reasons": [
+    "hackathon/用 Muse 模型做的应用，非供 Muse 使用的 skill/工具"
+   ]
+  },
+  {
+   "full_name": "maximilienmil/agencydiff",
+   "reasons": [
+    "hackathon/用 Muse 模型做的应用，非供 Muse 使用的 skill/工具"
+   ]
+  },
+  {
+   "full_name": "mofa-si/awesome-muse-video-2-videos",
+   "reasons": [
+    "面向Codex/WorkBuddy/Claude等外部agent调用Meta Muse Image/Video 2模型的技能，非Meta Muse个人agent的skill"
+   ]
+  },
+  {
+   "full_name": "mona-ziranyun/musetag-skill",
+   "reasons": [
+    "MuseTag品牌名，无Meta Muse指向"
+   ]
+  },
+  {
+   "full_name": "muse-by-osushi/osushi-skills",
+   "reasons": [
+    "仅owner用户名含muse，仓库本身与Meta Muse无关"
+   ]
+  },
+  {
+   "full_name": "muse-coder/llm_infra_skills",
+   "reasons": [
+    "仅owner用户名含muse，仓库本身与Meta Muse无关"
+   ]
+  },
+  {
+   "full_name": "muse-dave-lin/muse-invite-code-5w4yq0",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "muse-dave-lin/muse-invite-code-uafkd4",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "museon-ai/museon-skills",
+   "reasons": [
+    "Museon团队的Codex/Claude Code插件市场，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "mymuhyo/muse-optimization",
+   "reasons": [
+    "研究/评测/数据，非可用的 Muse skill/工具"
+   ]
+  },
+  {
+   "full_name": "nano-muse/nanomuse",
+   "reasons": [
+    "Meta Muse 替代品/独立个人 agent，非 Muse skill/合集/工具"
+   ]
+  },
+  {
+   "full_name": "nasirnaseer3737/muse-top-skills",
+   "reasons": [
+    "面向AntiGravity/Claude/Cursor的设计技能，无Meta Muse指向"
+   ]
+  },
+  {
+   "full_name": "nikolareljin/orphan-parts",
+   "reasons": [
+    "hackathon/用 Muse 模型做的应用，非供 Muse 使用的 skill/工具"
+   ]
+  },
+  {
+   "full_name": "nitrictech/sugabots",
+   "reasons": [
+    "Meta Muse 替代品/独立个人 agent，非 Muse skill/合集/工具"
+   ]
+  },
+  {
+   "full_name": "nullctipus/musedashanyskill",
+   "reasons": [
+    "Muse Dash游戏Mod，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "openmousse/openmousse",
+   "reasons": [
+    "Meta Muse 替代品/独立个人 agent，非 Muse skill/合集/工具"
+   ]
+  },
+  {
+   "full_name": "openmuseagent/openmuse",
+   "reasons": [
+    "Meta Muse 替代品/独立个人 agent，非 Muse skill/合集/工具"
+   ]
+  },
+  {
+   "full_name": "paveldumbrao/muse2-ai-montage-kit",
+   "reasons": [
+    "面向Codex/WorkBuddy/Claude等外部agent调用Meta Muse Image/Video 2模型的技能，非Meta Muse个人agent的skill"
+   ]
+  },
+  {
+   "full_name": "petar227p/npc-workshop",
+   "reasons": [
+    "name/description 无 Meta Muse 证据，仅 topic 蹭 muse/meta-muse，通用项目"
+   ]
+  },
+  {
+   "full_name": "petari-muse/skills",
+   "reasons": [
+    "仅owner用户名含muse，仓库本身与Meta Muse无关"
+   ]
+  },
+  {
+   "full_name": "peteedoo/project-template",
+   "reasons": [
+    "命中为 neuroskill-bci 技能，要求 Muse 2/S BCI/EEG 头环，与 Meta Muse 无关"
+   ]
+  },
+  {
+   "full_name": "pitari-muse/skills",
+   "reasons": [
+    "仅owner用户名含muse，仓库本身与Meta Muse无关"
+   ]
+  },
+  {
+   "full_name": "plykitai/awesome-muse-image-2-prompts",
+   "reasons": [
+    "面向Codex/WorkBuddy/Claude等外部agent调用Meta Muse Image/Video 2模型的技能，非Meta Muse个人agent的skill"
+   ]
+  },
+  {
+   "full_name": "plykitai/awesome-muse-video-2-prompts",
+   "reasons": [
+    "面向Codex/WorkBuddy/Claude等外部agent调用Meta Muse Image/Video 2模型的技能，非Meta Muse个人agent的skill"
+   ]
+  },
+  {
+   "full_name": "pvfrozty/muse-video-2-movie-engine",
+   "reasons": [
+    "面向Codex/WorkBuddy/Claude等外部agent调用Meta Muse Image/Video 2模型的技能，非Meta Muse个人agent的skill"
+   ]
+  },
+  {
+   "full_name": "qingltc/autonomous-qe-agent",
+   "reasons": [
+    "hackathon/用 Muse 模型做的应用，非供 Muse 使用的 skill/工具"
+   ]
+  },
+  {
+   "full_name": "rayvin04/setvia",
+   "reasons": [
+    "hackathon/用 Muse 模型做的应用，非供 Muse 使用的 skill/工具"
+   ]
+  },
+  {
+   "full_name": "reynold-hu/openeveryagentide",
+   "reasons": [
+    "Meta Muse 替代品/独立个人 agent，非 Muse skill/合集/工具"
+   ]
+  },
+  {
+   "full_name": "samuelrojasp/musescore-dictation-skills",
+   "reasons": [
+    "MuseScore乐谱软件，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "sandeepsubbiah/incidentlens",
+   "reasons": [
+    "hackathon/用 Muse 模型做的应用，非供 Muse 使用的 skill/工具"
+   ]
+  },
+  {
+   "full_name": "satifz/cursorskillmuse",
+   "reasons": [
+    "Cursor技能，无Meta Muse指向"
+   ]
+  },
+  {
+   "full_name": "seanblundin/aeo-ify",
+   "reasons": [
+    "Claude Code技能，仅提及Meta Muse为答案引擎，非Muse skill"
+   ]
+  },
+  {
+   "full_name": "sebgle/philai",
+   "reasons": [
+    "hackathon/用 Muse 模型做的应用，非供 Muse 使用的 skill/工具"
+   ]
+  },
+  {
+   "full_name": "semantius/awesome-agent-first",
+   "reasons": [
+    "name/description 无 Meta Muse 证据，仅 topic 蹭 muse/meta-muse，通用项目"
+   ]
+  },
+  {
+   "full_name": "sh4maran/muse-ai-invite-code",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "smiler488/muse-design-skill",
+   "reasons": [
+    "Claude Code技能，仅Muse-inspired UI，非Meta Muse skill"
+   ]
+  },
+  {
+   "full_name": "snafuxbt/musemusefut-skill",
+   "reasons": [
+    "名称/描述无Meta Muse指向，无法确认"
+   ]
+  },
+  {
+   "full_name": "soulyang/physics-museum",
+   "reasons": [
+    "museum 子串误报（Physics Museum），非 Meta Muse 技能"
+   ]
+  },
+  {
+   "full_name": "ss-miao/xiaodou-codes",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "steven-muse/academic-legal-writing-skills",
+   "reasons": [
+    "仅owner用户名含muse，仓库本身与Meta Muse无关"
+   ]
+  },
+  {
+   "full_name": "stevysmith/find-me-a-museum-image-skill",
+   "reasons": [
+    "museum词义误命中，非Meta Muse"
+   ]
+  },
+  {
+   "full_name": "suhasagg/cineverse-evolution-os-for-meta",
+   "reasons": [
+    "研究/评测/数据，非可用的 Muse skill/工具"
+   ]
+  },
+  {
+   "full_name": "suhasagg/museevolution-os-personal-superintelligence-evolution-platform-for-meta",
+   "reasons": [
+    "研究/评测/数据，非可用的 Muse skill/工具",
+    "Meta Muse-inspired的独立OS项目，非Muse skill/工具"
+   ]
+  },
+  {
+   "full_name": "surendranb/open-cmo-studio",
+   "reasons": [
+    "name/description 无 Meta Muse 证据，仅 topic 蹭 muse/meta-muse，通用项目"
+   ]
+  },
+  {
+   "full_name": "sys-dissect/meta-muse-sandbox-architecture",
+   "reasons": [
+    "研究/评测/数据，非可用的 Muse skill/工具"
+   ]
+  },
+  {
+   "full_name": "takashisasaki/museum-signage-aistudio",
+   "reasons": [
+    "museum 子串误报（博物馆标识应用），与 Meta Muse 无关"
+   ]
+  },
+  {
+   "full_name": "tanglele110-hash/museum-relic-stamp",
+   "reasons": [
+    "museum 子串误报（博物馆文物图章技能），非 Meta Muse 技能"
+   ]
+  },
+  {
+   "full_name": "tenlyra-ai/aiboom-agent-skills",
+   "reasons": [
+    "aiboom.ai MCP工作流（面向Claude Code/Cursor/Codex），Meta Muse 2.0仅为其模型之一"
+   ]
+  },
+  {
+   "full_name": "tertiarycourses/c997-business-transformation-with-ai-agents",
+   "reasons": [
+    "课程/courseware，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "tertiarycourses/tgs-2023036088-agentic-ai-for-video-creation-muse",
+   "reasons": [
+    "课程/courseware，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "tertiarycourses/tgs-2023037472-business-innovation-with-agentic-ai-and-ai-agents",
+   "reasons": [
+    "课程/courseware，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "tertiarycourses/tgs-2024043854-build-a-human-ai-workforce-with-autonomous-ai-agents",
+   "reasons": [
+    "课程/courseware，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "tertiarycourses/tgs-2026066846-create-micro-drama-with-ai-muse-edition",
+   "reasons": [
+    "课程/courseware，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "theinnerparty/met-museum-codex-plugin",
+   "reasons": [
+    "museum 子串误报（Met 博物馆 Codex 插件），非 Meta Muse 技能"
+   ]
+  },
+  {
+   "full_name": "tianjimeteor/muse-video-guide",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "timoncool/minimax-music3-studio",
+   "reasons": [
+    "音乐生成工作室，代码命中仅为 winamp_museum 子串误报"
+   ]
+  },
+  {
+   "full_name": "toddgrabowsky/data_handyman",
+   "reasons": [
+    "musings 子串误报（数据科学随笔合集），与 Meta Muse 无关"
+   ]
+  },
+  {
+   "full_name": "towardsyoung/super-muse-skill",
+   "reasons": [
+    "面向Codex/WorkBuddy/Claude等外部agent调用Meta Muse Image/Video 2模型的技能，非Meta Muse个人agent的skill"
+   ]
+  },
+  {
+   "full_name": "upcha77/openrouter-image-generate",
+   "reasons": [
+    "Hermes技能，meta/muse-image仅为默认模型"
+   ]
+  },
+  {
+   "full_name": "uslanozan/clear-context",
+   "reasons": [
+    "hackathon/用 Muse 模型做的应用，非供 Muse 使用的 skill/工具"
+   ]
+  },
+  {
+   "full_name": "wtrg/meta-muse-bot",
+   "reasons": [
+    "账号自动创建/邀请绕过 bot，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "xamirhamza77/poka-bot",
+   "reasons": [
+    "Meta Muse 替代品/独立个人 agent，非 Muse skill/合集/工具"
+   ]
+  },
+  {
+   "full_name": "xeriouspear/muse-referral-train",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "xiaotian112233/meta-muse-invite-code-s3szow",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "xiawangao/muse-invite-code",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "zhhwang168/pip-animation-skills",
+   "reasons": [
+    "Codex技能，Muse AI仅为出图目标，非Muse skill"
+   ]
+  },
+  {
+   "full_name": "zhouy8270-dev/muse-invite-code",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  },
+  {
+   "full_name": "zsqs88/meta-muse-invite-f0oy4u",
+   "reasons": [
+    "邀请码/推荐码/接龙池，非 skill/工具"
+   ]
+  }
+ ]
+}
